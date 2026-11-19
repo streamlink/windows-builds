@@ -8,7 +8,7 @@ GITREPO="${2:-}"
 GITREF="${3:-}"
 
 declare -A DEPS=(
-  [convert]=Imagemagick
+  [magick]=Imagemagick
   [curl]=curl
   [envsubst]=gettext
   [git]=git
@@ -141,16 +141,14 @@ get_assets() {
 prepare_icons() {
   log "Preparing icons"
   for size in 16 32 48 256; do
-    # --without-gui and --export-png have been deprecated since Inkscape 1.0.0
-    # Ubuntu 20.04 CI runner is using Inkscape 0.92.5
     inkscape \
-      --without-gui \
-      --export-png="${DIR_BUILD}/icon-${size}.png" \
+      --export-type=png \
+      --export-filename="${DIR_BUILD}/icon-${size}.png" \
       -w ${size} \
       -h ${size} \
       "${DIR_REPO}/icon.svg"
   done
-  convert \
+  magick \
     "${DIR_BUILD}/icon-"{16,32,48,256}.png \
     "${DIR_BUILD}/icon.ico"
 }
