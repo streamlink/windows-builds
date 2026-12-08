@@ -26,9 +26,9 @@ builds:
     platform: win_amd64
     pythonplatform: x86_64-pc-windows-msvc
     pythonembed:
-      version: 3.15.2
-      filename: python-v3.15.2-0-g5e58eaad-windows-x64-embed.zip
-      url: https://github.com/streamlink/python-windows-embed/releases/download/20261026-1/python-v3.15.2-0-g5e58eaad-windows-x64-embed.zip
-      sha256: c2465fc020a7e9ea590c61690c4aff766d73f879df79602a589fda96f19a3293
+      version: 3.15.3
+      filename: python-v3.15.3-0-g3c3c05ec-windows-x64-embed.zip
+      url: https://github.com/streamlink/python-windows-embed/releases/download/20261208-1/python-v3.15.3-0-g3c3c05ec-windows-x64-embed.zip
+      sha256: 990c8a15bc6b50fbd276c92b44c491d0e1cf3321b3570758deaa428add37b518
     assets:
       - ffmpeg-x86_64
