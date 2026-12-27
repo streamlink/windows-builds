@@ -1,6 +1,11 @@
 Changelog - streamlink/windows-builds
 ====
 
+## 8.7.0-1 (2026-12-27)
+
+- Updated Streamlink to 8.7.0, updated its dependencies
+- Updated Python from 3.15.2 to 3.15.3
+
 ## 8.6.3-1 (2026-10-29)
 
 - Updated Streamlink to 8.6.3, updated its dependencies with important security fixes
